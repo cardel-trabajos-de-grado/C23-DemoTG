@@ -9,12 +9,12 @@ Aplicación Flask de demostración que administra un registro de animales y prot
 | Director | Carlos Andrés Delgado Saavedra |
 | Universidad y programa | Universidad del Valle, sede Tuluá. Ingeniería de Sistemas |
 | Año | 2025 |
-| Repositorios del trabajo | [cors_cfg_security](https://github.com/cardel-trabajos-de-grado/C23-cors_cfg_security) (generador de mutantes), [DemoTG](https://github.com/cardel-trabajos-de-grado/C23-DemoTG) y [Prueba2](https://github.com/cardel-trabajos-de-grado/C23-Prueba2) (aplicaciones Flask con configuración de seguridad), [EJ_FlaskAPP](https://github.com/cardel-trabajos-de-grado/C23-EJ_FlaskAPP) (ejemplo de Flask), [MutPy_ej](https://github.com/cardel-trabajos-de-grado/C23-MutPy_ej) y [MutPy_SimpleTests](https://github.com/cardel-trabajos-de-grado/C23-MutPy_SimpleTests) (ejemplos con MutPy), [Pdf_TG](https://github.com/cardel-trabajos-de-grado/C23-Pdf_TG) (comparación de metodologías) |
+| Repositorios del trabajo | [cors_cfg_security](https://github.com/cardel-trabajos-de-grado/C23-cors_cfg_security) (generador de mutantes), [Prueba2](https://github.com/cardel-trabajos-de-grado/C23-Prueba2) (caso de estudio que cita el documento), [DemoTG](https://github.com/cardel-trabajos-de-grado/C23-DemoTG) (aplicación Flask con base de datos), [EJ_FlaskAPP](https://github.com/cardel-trabajos-de-grado/C23-EJ_FlaskAPP) (ejemplo de Flask), [MutPy_ej](https://github.com/cardel-trabajos-de-grado/C23-MutPy_ej) y [MutPy_SimpleTests](https://github.com/cardel-trabajos-de-grado/C23-MutPy_SimpleTests) (ejemplos con MutPy), [Pdf_TG](https://github.com/cardel-trabajos-de-grado/C23-Pdf_TG) (comparación de metodologías) |
 | Repositorio original | [Juan0419/DemoTG](https://github.com/Juan0419/DemoTG) |
 
 ## De qué trata
 
-El trabajo usa pruebas de mutación para detectar fallas en la configuración de seguridad de aplicaciones Flask. DemoTG es una de las aplicaciones de ejemplo. Su configuración vive en clases aparte, con los mismos atributos que modifica el generador de mutantes de cors_cfg_security.
+El trabajo usa pruebas de mutación para detectar fallas en la configuración de seguridad de aplicaciones Flask. DemoTG es una de las aplicaciones de ejemplo. El documento del trabajo no la cita por su nombre: su caso de estudio es Prueba2. Su configuración vive en clases aparte, con los mismos atributos que modifica el generador de mutantes de cors_cfg_security.
 
 ## Cómo funciona
 
@@ -71,7 +71,7 @@ Los pasos salen del código y no se volvieron a probar.
 3. Ajustar en `App.py` los datos de conexión.
 4. Ejecutar `python App.py`, que abre el puerto 3000. Las pruebas se corren con `python -m unittest test_app`.
 
-Las pruebas cubren el acceso desde los dos orígenes permitidos, el rechazo de un origen desconocido y los métodos HTTP de `/animals-json`.
+Las pruebas cubren el acceso desde los dos orígenes permitidos, el rechazo de un origen desconocido y los métodos HTTP de `/animals-json`. Son las mismas comprobaciones de la tabla 6.1 del documento, que las reporta como aprobadas.
 
 ## Limitaciones
 
